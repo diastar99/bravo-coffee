@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>브라보 커피차 | 프리미엄 케이터링</title>
-  <meta name="description" content="수원 광교 갤러리아 백화점 카페 페스틴 직영 1호 이동 커피차. 연예인 서포트, 촬영장, 기업행사 맞춤형 케이터링." />
+  <title>브라보 커피차 | 연예인 서포트·기업행사·촬영장 커피차 케이터링</title>
+  <meta name="description" content="브라보 커피차 — 수원 광교 갤러리아 백화점 카페 페스틴 직영 1호 이동 커피차. 연예인 서포트·촬영장·기업행사 커피차 케이터링을 김포·수도권·전국으로 출장 운영합니다. 음료 3,000원/잔부터, 현수막·컵홀더 스티커까지." />
   <link rel="icon" type="image/png" href="img/favicon-64.png" />
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
@@ -14,15 +14,19 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="브라보 커피차" />
   <meta property="og:locale" content="ko_KR" />
-  <meta property="og:title" content="연예인 서포트·기업행사 커피차 케이터링 | 브라보 커피차" />
-  <meta property="og:description" content="수원 광교 갤러리아 백화점 카페 페스틴 직영 1호 이동 커피차. 음료 3,000원/잔부터, 현수막·컵홀더 스티커 제작, 전국 출장." />
+  <meta property="og:title" content="연예인 서포트·기업행사·촬영장 커피차 케이터링 | 브라보 커피차" />
+  <meta property="og:description" content="브라보 커피차 — 수원 광교 갤러리아 백화점 카페 페스틴 직영 1호 이동 커피차. 음료 3,000원/잔부터, 현수막·컵홀더 스티커 제작, 김포·수도권·전국 출장." />
   <meta property="og:url" content="https://diastar99.github.io/bravo-coffee/" />
   <meta property="og:image" content="https://diastar99.github.io/bravo-coffee/img/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="행사 현장에 설치된 브라보 커피차" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="연예인 서포트·기업행사 커피차 케이터링 | 브라보 커피차" />
   <meta name="twitter:description" content="연예인 서포트·기업행사·촬영장 커피차 케이터링. 3,000원/잔부터, 현수막·컵홀더 출력 서비스, 전국 출장." />
   <meta name="twitter:image" content="https://diastar99.github.io/bravo-coffee/img/og-image.jpg" />
+  <meta name="twitter:image:alt" content="행사 현장에 설치된 브라보 커피차" />
   <link rel="preload" as="image" href="img/hero-wide.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -33,19 +37,54 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService",
+        "@type": ["LocalBusiness", "FoodEstablishment"],
+        "@id": "https://diastar99.github.io/bravo-coffee/#business",
         "name": "브라보 커피차 (브라보푸드)",
+        "alternateName": "브라보 커피차",
+        "description": "수원 광교 갤러리아 백화점 카페 페스틴 직영 1호 이동 커피차. 연예인 서포트·촬영장·기업행사 맞춤형 커피차 케이터링을 김포·수도권·전국으로 출장 운영합니다.",
         "url": "https://diastar99.github.io/bravo-coffee/",
+        "image": "https://diastar99.github.io/bravo-coffee/img/og-image.jpg",
+        "logo": "https://diastar99.github.io/bravo-coffee/img/logo.png",
         "telephone": "+82-10-8528-1782",
         "email": "bravo1782@naver.com",
         "address": { "@type": "PostalAddress", "addressLocality": "김포시", "addressRegion": "경기도", "addressCountry": "KR" },
-        "areaServed": "KR",
-        "priceRange": "₩3,000~/잔"
+        "areaServed": { "@type": "Country", "name": "대한민국" },
+        "priceRange": "₩3,000~/잔",
+        "currenciesAccepted": "KRW",
+        "paymentAccepted": "계좌이체, 신용카드, 현금영수증, 세금계산서",
+        "sameAs": [
+          "https://www.instagram.com/bravo_1782",
+          "https://open.kakao.com/o/sGcw615e",
+          "https://maps.google.com/?cid=6679783431343088772"
+        ],
+        "hasMap": "https://maps.google.com/?cid=6679783431343088772",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "커피차 케이터링 음료 티어",
+          "itemListElement": [
+            { "@type": "Offer", "name": "SIMPLE (잔당 3,000원 · 최소 150잔)", "price": "3000", "priceCurrency": "KRW" },
+            { "@type": "Offer", "name": "STANDARD (잔당 3,500원 · 최소 120잔)", "price": "3500", "priceCurrency": "KRW" },
+            { "@type": "Offer", "name": "PREMIUM (잔당 4,000원 · 최소 120잔)", "price": "4000", "priceCurrency": "KRW" }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://diastar99.github.io/bravo-coffee/#website",
+        "name": "브라보 커피차",
+        "url": "https://diastar99.github.io/bravo-coffee/",
+        "inLanguage": "ko-KR",
+        "publisher": { "@id": "https://diastar99.github.io/bravo-coffee/#business" }
       },
       {
         "@type": "WebPage",
+        "@id": "https://diastar99.github.io/bravo-coffee/#webpage",
         "name": "연예인 서포트·기업행사 커피차 케이터링 | 브라보 커피차",
-        "url": "https://diastar99.github.io/bravo-coffee/"
+        "url": "https://diastar99.github.io/bravo-coffee/",
+        "inLanguage": "ko-KR",
+        "isPartOf": { "@id": "https://diastar99.github.io/bravo-coffee/#website" },
+        "about": { "@id": "https://diastar99.github.io/bravo-coffee/#business" },
+        "primaryImageOfPage": "https://diastar99.github.io/bravo-coffee/img/og-image.jpg"
       },
       {
         "@type": "FAQPage",
