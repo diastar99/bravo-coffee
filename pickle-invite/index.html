@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>피클(Pickle) 초대 링크 | 나만의 AI 비서 초대장</title>
+  <meta name="description" content="나만의 AI 비서 '피클' 초대 링크입니다. 초대 링크 1 또는 2로 시작하세요. 선착순이라 먼저 마감된 경우 다른 링크를 이용해 주세요." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#143324" />
+  <link rel="canonical" href="https://diastar99.github.io/bravo-coffee/pickle-invite/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="피클 초대" />
+  <meta property="og:title" content="피클(Pickle) 초대 링크 — 나만의 AI 비서 초대장" />
+  <meta property="og:description" content="메일·일정·예약·자료 정리까지 챙겨 주는 AI 비서 '피클'. 아래 초대 링크로 시작해 보세요." />
+  <meta property="og:url" content="https://diastar99.github.io/bravo-coffee/pickle-invite/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="피클(Pickle) 초대 링크" />
+  <meta name="twitter:description" content="메일·일정·예약·자료 정리까지 챙겨 주는 AI 비서 '피클' 초대 링크입니다." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23143324'/%3E%3Cpath d='M18 22h28a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H32l-8 7v-7h-6a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4z' fill='%23e9c996'/%3E%3Ccircle cx='25' cy='31' r='2.6' fill='%23143324'/%3E%3Ccircle cx='32' cy='31' r='2.6' fill='%23143324'/%3E%3Ccircle cx='39' cy='31' r='2.6' fill='%23143324'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg-1: #f8f4ec;
+      --bg-2: #edf3ee;
+      --card: #ffffff;
+      --ink: #18201b;
+      --muted: #5d6760;
+      --line: #e2d9c8;
+      --green-deep: #143324;
+      --green-mid: #1f4b35;
+      --green-soft: #e8f1ea;
+      --blue-deep: #1b3f8f;
+      --blue-mid: #2455bd;
+      --blue-soft: #e8eefb;
+      --gold: #cfa366;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow: 0 18px 46px rgba(20, 51, 36, 0.10), 0 2px 6px rgba(20, 51, 36, 0.06);
+      --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+      background:
+        radial-gradient(900px 520px at 12% -8%, rgba(207, 163, 102, 0.20), transparent 62%),
+        radial-gradient(760px 480px at 100% 0%, rgba(31, 75, 53, 0.16), transparent 60%),
+        linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      background-attachment: fixed;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: clamp(16px, 4vw, 40px) clamp(12px, 4vw, 24px) calc(clamp(24px, 4vw, 40px) + env(safe-area-inset-bottom));
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    /* 상단 브랜드 */
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 4px 0 clamp(14px, 3vw, 22px);
+      color: var(--green-deep);
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      flex: 0 0 auto;
+      border-radius: 10px;
+      background: var(--green-deep);
+      display: grid;
+      place-items: center;
+    }
+    .brand-mark svg { width: 22px; height: 22px; display: block; }
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    /* 메인 카드 */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      padding: clamp(22px, 6vw, 40px) clamp(18px, 5.5vw, 36px) clamp(22px, 5.5vw, 34px);
+      overflow: hidden;
+      position: relative;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--green-deep), var(--green-mid) 55%, var(--gold));
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 4px 0 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green-deep);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(24px, 6.4vw, 31px);
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      color: var(--green-deep);
+      word-break: keep-all;
+    }
+    h1 em {
+      font-style: normal;
+      color: var(--green-mid);
+      background: linear-gradient(transparent 62%, rgba(207, 163, 102, 0.42) 62%);
+      padding: 0 2px;
+    }
+
+    .lead {
+      margin: 0 0 18px;
+      color: #3b463f;
+      font-size: clamp(15px, 4vw, 16.5px);
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+
+    .chips {
+      list-style: none;
+      margin: 0 0 24px;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chips li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--bg-1);
+      color: #3b463f;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .chips li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* 초대 링크 블록 */
+    .links {
+      display: grid;
+      gap: 14px;
+    }
+
+    .invite {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 16px 16px 14px;
+      background: #fffdf9;
+    }
+    .invite--1 { border-color: #cfe0d4; background: #f6faf7; }
+    .invite--2 { border-color: #d3ddf3; background: #f6f8fd; }
+
+    .invite-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .invite-label {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+    .invite--1 .invite-label { color: var(--green-deep); }
+    .invite--2 .invite-label { color: var(--blue-deep); }
+    .invite-hint {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 58px;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      color: #fff;
+      font-size: clamp(16px, 4.4vw, 17.5px);
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      text-align: center;
+      line-height: 1.3;
+      box-shadow: 0 8px 18px rgba(20, 51, 36, 0.18);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    .btn .arrow {
+      font-size: 1.05em;
+      line-height: 1;
+      transform: translateY(-0.5px);
+    }
+    .btn--1 { background: linear-gradient(180deg, #1f5a3d 0%, #143324 100%); }
+    .btn--2 { background: linear-gradient(180deg, #2a5fc8 0%, #1b3f8f 100%); box-shadow: 0 8px 18px rgba(27, 63, 143, 0.20); }
+    .btn:hover { filter: brightness(1.06); }
+    .btn:active { transform: translateY(1px); box-shadow: 0 3px 8px rgba(20, 51, 36, 0.18); }
+    .btn:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .copy-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 6px 6px 6px 12px;
+      border-radius: 10px;
+      background: #fff;
+      border: 1px dashed var(--line);
+    }
+    .copy-url {
+      flex: 1 1 auto;
+      min-width: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 12.5px;
+      color: #3b463f;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      user-select: all;
+    }
+    .copy-url::-webkit-scrollbar { display: none; }
+
+    .copy-btn {
+      flex: 0 0 auto;
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--bg-1);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      border-radius: 8px;
+      padding: 8px 11px;
+      min-height: 36px;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    .copy-btn:hover { background: #f1eadb; }
+    .copy-btn:active { transform: translateY(1px); }
+    .copy-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .copy-btn.is-done {
+      background: var(--green-deep);
+      border-color: var(--green-deep);
+      color: #fff;
+    }
+
+    /* 안내 */
+    .notice {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      background: #fbf6ea;
+      border: 1px solid #ecdcbc;
+      color: #5a4a2a;
+      font-size: 13.5px;
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+    .notice svg {
+      flex: 0 0 auto;
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      color: #a97a2e;
+    }
+
+    .foot {
+      margin: 18px 4px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    /* 화면 낭독기 전용 */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 380px) {
+      .invite-head { flex-direction: column; align-items: flex-start; gap: 2px; }
+      .copy-url { font-size: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn, .btn:active, .copy-btn:active { transition: none; transform: none; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .card { box-shadow: none; }
+      .copy-btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand" aria-label="피클 초대">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 20h32a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H34l-10 8v-8h-8a6 6 0 0 1-6-6V26a6 6 0 0 1 6-6z" fill="#e9c996"/>
+          <circle cx="24" cy="32" r="3" fill="#143324"/>
+          <circle cx="32" cy="32" r="3" fill="#143324"/>
+          <circle cx="40" cy="32" r="3" fill="#143324"/>
+        </svg>
+      </span>
+      <span class="brand-name">Pickle Invite</span>
+    </div>
+
+    <main class="card">
+      <p class="eyebrow">🎟️ 초대 링크</p>
+      <h1>나만의 AI 비서 <em>'피클'</em><br />초대합니다</h1>
+      <p class="lead">
+        요즘 메일·일정·예약·자료 정리까지 대신 챙겨 주는 AI 에이전트 '피클'을 쓰고 있어요.
+        가입하면 서로의 피클끼리 직접 이야기하고 일정을 맞출 수 있습니다.
+      </p>
+
+      <ul class="chips" aria-label="피클이 하는 일">
+        <li>메일 정리</li>
+        <li>일정 챙기기</li>
+        <li>예약·자료 조사</li>
+        <li>피클끼리 대화</li>
+      </ul>
+
+      <div class="links">
+        <section class="invite invite--1" aria-labelledby="invite1-label">
+          <div class="invite-head">
+            <span class="invite-label" id="invite1-label">초대 링크 1</span>
+            <span class="invite-hint">버튼을 누르면 피클 초대 페이지가 열립니다</span>
+          </div>
+          <a class="btn btn--1"
+             href="https://pickle.com/i/K96LG9FVNMZ8"
+             target="_blank" rel="noopener noreferrer">
+            <span>초대 링크 1로 시작하기</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <div class="copy-row">
+            <code class="copy-url" id="url1">https://pickle.com/i/K96LG9FVNMZ8</code>
+            <button class="copy-btn" type="button" data-copy="https://pickle.com/i/K96LG9FVNMZ8" aria-label="초대 링크 1 주소 복사">복사</button>
+          </div>
+        </section>
+
+        <section class="invite invite--2" aria-labelledby="invite2-label">
+          <div class="invite-head">
+            <span class="invite-label" id="invite2-label">초대 링크 2</span>
+            <span class="invite-hint">버튼을 누르면 피클 초대 페이지가 열립니다</span>
+          </div>
+          <a class="btn btn--2"
+             href="https://pickle.com/i/3Y3P5VHZR2YM"
+             target="_blank" rel="noopener noreferrer">
+            <span>초대 링크 2로 시작하기</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <div class="copy-row">
+            <code class="copy-url" id="url2">https://pickle.com/i/3Y3P5VHZR2YM</code>
+            <button class="copy-btn" type="button" data-copy="https://pickle.com/i/3Y3P5VHZR2YM" aria-label="초대 링크 2 주소 복사">복사</button>
+          </div>
+        </section>
+      </div>
+
+      <p class="notice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 8v5"></path>
+          <path d="M12 16.5h.01"></path>
+        </svg>
+        <span>※ 선착순 코드라 먼저 마감된 경우 다른 링크를 눌러 주세요.</span>
+      </p>
+
+      <p class="foot">
+        두 링크 중 하나만 사용하시면 됩니다. 함께 쓸 수 있는 '피클' 초대 링크입니다.
+      </p>
+    </main>
+  </div>
+
+  <p class="sr-only" role="status" aria-live="polite" id="live"></p>
+
+  <script>
+    (function () {
+      var live = document.getElementById('live');
+
+      function announce(msg) {
+        if (!live) return;
+        live.textContent = '';
+        window.setTimeout(function () { live.textContent = msg; }, 30);
+      }
+
+      function legacyCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '0';
+        ta.style.left = '-9999px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).then(
+            function () { return true; },
+            function () { return legacyCopy(text); }
+          );
+        }
+        return Promise.resolve(legacyCopy(text));
+      }
+
+      var buttons = document.querySelectorAll('.copy-btn');
+      Array.prototype.forEach.call(buttons, function (btn) {
+        var timer = null;
+        btn.addEventListener('click', function () {
+          var text = btn.getAttribute('data-copy') || '';
+          var label = btn.getAttribute('aria-label') || '주소 복사';
+          copyText(text).then(function (ok) {
+            window.clearTimeout(timer);
+            btn.classList.toggle('is-done', ok);
+            btn.textContent = ok ? '복사됨 ✓' : '복사 실패';
+            announce(ok ? label.replace('주소 복사', '주소를 복사했습니다.') : '복사에 실패했습니다. 주소를 길게 눌러 직접 복사해 주세요.');
+            timer = window.setTimeout(function () {
+              btn.classList.remove('is-done');
+              btn.textContent = '복사';
+            }, 1800);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
